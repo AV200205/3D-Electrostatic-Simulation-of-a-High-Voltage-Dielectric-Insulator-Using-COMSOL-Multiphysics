@@ -675,7 +675,7 @@ Indian Institute of Technology Kanpur
 
 **Course:** High Voltage Power Transmission Engineering (EE698S)  
 **Instructor:** Prof. Alok Ranjan Verma  
-**Academic Year:** 2026–2027
+**Academic Year:** 2025–2026
 
 ---
 
